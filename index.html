@@ -11,7 +11,8 @@
 
 <canvas id="matrix"></canvas>
 <div id="popup" class="popup"></div>
-
+<div id="popup" class="popup"></div>
+<div id="invalidTokenBanner">INVALID TOKEN</div>
 <div class="view active" id="intro">
 <h1>ZORGO</h1>
 <div class="fill">Elite Web & API Penetration Tester</div>
@@ -44,6 +45,7 @@
 <button onclick="copy(jsonBox)">COPY JSON</button>
 <div id="algoDisplay"></div>
 </div>
+
 <div id="algList"></div>
 
 <div class="ops">
@@ -59,6 +61,40 @@
 <input id="verifySecret" placeholder="Enter Secret">
 <br><br>
 <button onclick="verifyJWT()">CHECK</button>
+</div>
+
+<!-- NEW JWT INSIGHTS PANEL -->
+
+<div class="panel insights">
+<h3>JWT INSIGHTS</h3>
+
+<div id="tokenStatus" class="token-status"></div>
+
+<div class="insight-grid">
+
+<div class="insight">
+<div class="label">Issued At</div>
+<div id="iatRaw"></div>
+<div class="time" id="iatHuman"></div>
+</div>
+
+<div class="insight">
+<div class="label">Expiration</div>
+<div id="expRaw"></div>
+<div class="time" id="expHuman"></div>
+<div class="countdown" id="expRemain"></div>
+</div>
+
+<div class="insight">
+<div class="label">Not Before</div>
+<div id="nbfRaw"></div>
+<div class="time" id="nbfHuman"></div>
+</div>
+
+</div>
+
+<div id="insightMsg"></div>
+
 </div>
 
 </div>
